@@ -1,7 +1,7 @@
 # Laboratorium Komputer Prodi
 
 ## Deskripsi
-Website Sistem Informasi Laboratorium Komputer merupakan website yang digunakan untuk memberikan informasi mengenai laboratorium komputer serta membantu pengelolaan data laboratorium.
+Website Laboratorium Komputer Prodi merupakan website yang menyediakan informasi mengenai laboratorium komputer, fasilitas yang tersedia, serta membantu mahasiswa memperoleh informasi terkait kegiatan dan layanan laboratorium.
 
 ## Fitur Website
 - Halaman Beranda
@@ -21,5 +21,4 @@ Website Sistem Informasi Laboratorium Komputer merupakan website yang digunakan 
 ## Anggota Kelompok
 Website ini dibuat sebagai tugas kelompok praktikum.
 
-## Pengembang
-Bagian Selvi Mardiana: Beranda dan Dashboard Admin.
+Bagian A: Selvi Mardiana – Beranda dan Dashboard Admin.
