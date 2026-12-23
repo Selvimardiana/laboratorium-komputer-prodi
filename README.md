@@ -1,4 +1,4 @@
-# Sistem Informasi Laboratorium Komputer
+# Laboratorium Komputer Prodi
 
 ## Deskripsi
 Website Sistem Informasi Laboratorium Komputer merupakan website yang digunakan untuk memberikan informasi mengenai laboratorium komputer serta membantu pengelolaan data laboratorium.
