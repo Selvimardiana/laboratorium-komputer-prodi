@@ -18,7 +18,6 @@ Website Laboratorium Komputer Prodi merupakan website yang menyediakan informasi
 - CSS
 - JavaScript
 
-## Anggota Kelompok
-Website ini dibuat sebagai tugas kelompok praktikum.
-
+## Pengembang
+Website ini dibuat sebagai tugas kelompok.
 Bagian A: Selvi Mardiana – Beranda dan Dashboard Admin.
