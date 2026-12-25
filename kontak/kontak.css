@@ -1,0 +1,190 @@
+/* Gaya khusus halaman Kontak (melengkapi ../style.css) */
+
+.kontak-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.pengantar {
+  margin: 0 0 1.25rem;
+  color: var(--warna-teks-redup);
+}
+
+.judul-kecil {
+  font-size: 1.1rem;
+  margin-bottom: 0.65rem;
+}
+
+.wajib {
+  color: var(--warna-galat);
+}
+
+.opsional {
+  font-weight: 400;
+  color: var(--warna-teks-redup);
+}
+
+.bantuan {
+  margin: 0.3rem 0 0;
+  font-size: 0.85rem;
+  color: var(--warna-teks-redup);
+}
+
+.catatan-kecil {
+  margin: 0.6rem 0 0;
+  font-size: 0.85rem;
+  color: var(--warna-teks-redup);
+}
+
+/* Keadaan isian tidak sah */
+.kelompok-isian.tidak-sah label {
+  color: var(--warna-galat);
+}
+
+.kelompok-isian.tidak-sah input,
+.kelompok-isian.tidak-sah select,
+.kelompok-isian.tidak-sah textarea {
+  border-color: var(--warna-galat);
+  background: #fff7f8;
+}
+
+.kelompok-isian.tidak-sah .pesan-galat {
+  font-weight: 700;
+}
+
+/* Tombol */
+.tombol-baris {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.15rem;
+}
+
+.tombol-kedua {
+  display: inline-block;
+  padding: 0.65rem 1.4rem;
+  border: 1px solid var(--warna-garis);
+  border-radius: var(--radius);
+  background: var(--warna-tint);
+  color: var(--warna-gelap);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.tombol-kedua:hover {
+  background: var(--warna-garis);
+}
+
+/* Notifikasi sukses */
+.notifikasi-sukses {
+  margin-bottom: 1.25rem;
+  padding: 1rem 1.2rem;
+  border-left: 4px solid #1f7a4d;
+  border-radius: var(--radius);
+  background: #e7f6ee;
+  color: #14532d;
+}
+
+.notifikasi-sukses h3 {
+  margin: 0 0 0.35rem;
+  color: #14532d;
+  font-size: 1.05rem;
+}
+
+.notifikasi-sukses p {
+  margin: 0 0 0.3rem;
+  max-width: none;
+  color: #14532d;
+}
+
+.notifikasi-sukses:focus {
+  outline: 3px solid #1f7a4d;
+  outline-offset: 2px;
+}
+
+/* Kolom informasi */
+.info-kontak {
+  display: grid;
+  gap: 1.25rem;
+}
+
+address {
+  font-style: normal;
+  margin-bottom: 0.25rem;
+}
+
+.tabel-jam {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.tabel-jam th,
+.tabel-jam td {
+  padding: 0.45rem 0;
+  text-align: left;
+  border-bottom: 1px dashed var(--warna-garis);
+}
+
+.tabel-jam tr:last-child th,
+.tabel-jam tr:last-child td {
+  border-bottom: 0;
+}
+
+.tabel-jam td {
+  text-align: right;
+  white-space: nowrap;
+  color: var(--warna-teks-redup);
+}
+
+.status-buka {
+  margin: 0.85rem 0 0;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.status-buka.buka {
+  color: #1a7f4b;
+}
+
+.status-buka.tutup {
+  color: var(--warna-galat);
+}
+
+.daftar-kontak {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.daftar-kontak li + li {
+  margin-top: 0.4rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 860px) {
+  .kontak-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tombol-kedua {
+    transition: none;
+  }
+}

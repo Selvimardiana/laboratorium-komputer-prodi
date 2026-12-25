@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulir permohonan peminjaman alat dan ruang Laboratorium Komputer Prodi, lengkap dengan alamat dan jam buka layanan (data fiktif).">
+  <title>Kontak dan Peminjaman | Laboratorium Komputer Prodi</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="kontak.css">
+  <script src="../script.js" defer></script>
+  <script src="kontak.js" defer></script>
+</head>
+
+<body>
+  <a class="lewati-ke-konten" href="#konten">Lewati ke konten utama</a>
+
+  <header>
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a class="logo" href="../index.html">Lab Komputer</a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu">
+        ☰
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="../index.html">Beranda</a></li>
+        <li><a href="../tentang.html">Tentang</a></li>
+        <li><a href="../fasilitas.html">Fasilitas</a></li>
+        <li><a href="kontak.html" aria-current="page">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="konten">
+    <section class="hero-halaman" aria-labelledby="judul-halaman">
+      <div class="hero-content">
+        <h1 id="judul-halaman">Kontak dan Peminjaman</h1>
+        <p>
+          Ajukan permohonan peminjaman alat atau ruang laboratorium lewat formulir di bawah,
+          atau hubungi kami melalui alamat dan jam buka layanan. Seluruh data di halaman ini fiktif.
+        </p>
+        <ul class="fakta">
+          <li><strong>1</strong> hari sebelum pemakaian</li>
+          <li><strong>6</strong> hari layanan per minggu</li>
+          <li><strong>2</strong> ruang praktikum</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="kontak-grid" aria-label="Formulir peminjaman dan informasi kontak">
+
+      <div class="kartu">
+        <h2 id="judul-formulir">Formulir Permohonan Peminjaman</h2>
+        <p class="pengantar">
+          Isi data peminjam dan pilihan alat atau ruang. Kolom bertanda
+          <span aria-hidden="true">*</span> wajib diisi. Ajukan paling lambat satu hari sebelum tanggal pemakaian.
+        </p>
+
+        <div class="notifikasi-sukses" id="notifikasi-sukses" role="status" tabindex="-1" hidden>
+          <h3>Permohonan berhasil dikirim</h3>
+          <p id="ringkasan-permohonan"></p>
+          <p class="catatan-kecil">Ini simulasi tanpa server: data hanya ditampilkan di halaman ini.</p>
+        </div>
+
+        <form id="formulir-peminjaman" class="formulir" novalidate>
+          <div class="kelompok-isian">
+            <label for="nama">Nama lengkap <span class="wajib" aria-hidden="true">*</span></label>
+            <input type="text" id="nama" name="nama" autocomplete="name" placeholder="Contoh: Andi Saputra"
+                   aria-describedby="galat-nama" required>
+            <p class="pesan-galat" id="galat-nama" aria-live="polite"></p>
+          </div>
+
+          <div class="kelompok-isian">
+            <label for="email">Email <span class="wajib" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="nama@kampus.ac.id"
+                   aria-describedby="galat-email" required>
+            <p class="pesan-galat" id="galat-email" aria-live="polite"></p>
+          </div>
+
+          <div class="kelompok-isian">
+            <label for="nomor-hp">Nomor HP <span class="wajib" aria-hidden="true">*</span></label>
+            <input type="tel" id="nomor-hp" name="nomor-hp" inputmode="tel" autocomplete="tel" placeholder="0812-3456-7890"
+                   aria-describedby="bantuan-hp galat-nomor-hp" required>
+            <p class="bantuan" id="bantuan-hp">Diawali 08 atau +62, 10–13 angka.</p>
+            <p class="pesan-galat" id="galat-nomor-hp" aria-live="polite"></p>
+          </div>
+
+          <div class="kelompok-isian">
+            <label for="tanggal">Tanggal pemakaian <span class="wajib" aria-hidden="true">*</span></label>
+            <input type="date" id="tanggal" name="tanggal" aria-describedby="bantuan-tanggal galat-tanggal" required>
+            <p class="bantuan" id="bantuan-tanggal">Paling cepat hari ini, Senin sampai Sabtu (lab tutup hari Minggu).</p>
+            <p class="pesan-galat" id="galat-tanggal" aria-live="polite"></p>
+          </div>
+
+          <div class="kelompok-isian">
+            <label for="alat">Alat atau ruang <span class="wajib" aria-hidden="true">*</span></label>
+            <select id="alat" name="alat" aria-describedby="galat-alat" required>
+              <option value="">-- Pilih alat atau ruang --</option>
+              <optgroup label="Alat">
+                <option value="Laptop">Laptop</option>
+                <option value="Proyektor">Proyektor</option>
+                <option value="Keyboard">Keyboard</option>
+                <option value="Mouse">Mouse</option>
+                <option value="Router jaringan">Router jaringan</option>
+              </optgroup>
+              <optgroup label="Ruang">
+                <option value="Ruang Lab 1">Ruang Lab 1</option>
+                <option value="Ruang Lab 2">Ruang Lab 2</option>
+              </optgroup>
+            </select>
+            <p class="pesan-galat" id="galat-alat" aria-live="polite"></p>
+          </div>
+
+          <div class="kelompok-isian">
+            <label for="keterangan">Keperluan <span class="opsional">(opsional)</span></label>
+            <textarea id="keterangan" name="keterangan" rows="3" maxlength="200" placeholder="Contoh: praktikum basis data, 2 unit laptop"
+                      aria-describedby="bantuan-keterangan galat-keterangan"></textarea>
+            <p class="bantuan" id="bantuan-keterangan">Maksimal 200 karakter. <span id="hitung-keterangan">0/200</span></p>
+            <p class="pesan-galat" id="galat-keterangan" aria-live="polite"></p>
+          </div>
+
+          <div class="tombol-baris">
+            <button class="tombol" type="submit">Kirim Permohonan</button>
+            <button class="tombol-kedua" type="reset">Bersihkan Isian</button>
+          </div>
+        </form>
+      </div>
+
+      <aside class="info-kontak" aria-label="Informasi alamat dan jam buka laboratorium">
+        <div class="kartu">
+          <h2 class="judul-kecil">Alamat Lab</h2>
+          <address>
+            Gedung C Lantai 2, Laboratorium Komputer Prodi<br>
+            Kampus Universitas Nusantara<br>
+            Jalan Contoh Raya Nomor 45, Bandung 40123
+          </address>
+          <p class="catatan-kecil">Alamat fiktif untuk keperluan tugas kuliah.</p>
+        </div>
+
+        <div class="kartu">
+          <h2 class="judul-kecil">Jam Buka</h2>
+          <table class="tabel-jam">
+            <caption class="sr-only">Jadwal jam buka laboratorium</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Senin – Jumat</th>
+                <td>08.00 – 16.00 WITA</td>
+              </tr>
+              <tr>
+                <th scope="row">Sabtu</th>
+                <td>08.00 – 12.00 WITA</td>
+              </tr>
+              <tr>
+                <th scope="row">Minggu dan hari libur</th>
+                <td>Tutup</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="status-buka" id="status-buka">Memeriksa jam operasional…</p>
+        </div>
+
+        <div class="kartu">
+          <h2 class="judul-kecil">Kontak Cepat</h2>
+          <ul class="daftar-kontak">
+            <li>Telepon: <a href="tel:+622212345678">(022) 1234-5678</a></li>
+            <li>WhatsApp: <a href="https://wa.me/6281234567890">0812-3456-7890</a></li>
+            <li>Email: <a href="mailto:labkom@kampus.ac.id">labkom@kampus.ac.id</a></li>
+          </ul>
+          <p class="catatan-kecil">Nomor dan email fiktif. Untuk peminjaman, gunakan formulir di halaman ini.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Laboratorium Komputer Prodi. All Rights Reserved.</p>
+    <a href="../admin/index.html">Login Admin</a>
+  </footer>
+</body>
+</html>

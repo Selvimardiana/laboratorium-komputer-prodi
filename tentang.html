@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profil, visi misi, dan tata tertib Laboratorium Komputer Prodi (organisasi fiktif).">
+  <title>Tentang | Laboratorium Komputer Prodi</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="tentang.js" defer></script>
+</head>
+<body>
+  <a class="lewati-ke-konten" href="#konten">Lewati ke konten utama</a>
+
+  <header>
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a class="logo" href="index.html">Lab Komputer</a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu">
+        ☰
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html" aria-current="page">Tentang</a></li>
+        <li><a href="fasilitas.html">Fasilitas</a></li>
+        <li><a href="kontak/kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="konten">
+    <section class="hero-halaman" aria-labelledby="judul-halaman">
+      <div class="hero-content">
+        <h1 id="judul-halaman">Tentang Laboratorium Komputer Prodi</h1>
+        <p>
+          Laboratorium Komputer Prodi merupakan fasilitas yang digunakan oleh mahasiswa
+          untuk melaksanakan kegiatan praktikum, peminjaman ruang, dan peminjaman alat.
+          Seluruh nama dan data di situs ini fiktif untuk keperluan tugas kuliah.
+        </p>
+        <ul class="fakta">
+          <li><strong>2</strong> ruang praktikum</li>
+          <li><strong>40</strong> komputer</li>
+          <li><strong>6</strong> hari layanan</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="deskripsi" aria-labelledby="judul-profil">
+      <h2 id="judul-profil">Profil Lab</h2>
+      <div class="kartu dua-kolom">
+        <div>
+          <p>
+            Laboratorium Komputer Prodi menyediakan fasilitas komputer dan perangkat pendukung
+            untuk menunjang kegiatan akademik mahasiswa di bidang pemrograman, jaringan, dan basis data.
+          </p>
+          <p>
+            Selain praktikum, mahasiswa dapat meminjam proyektor, laptop, dan perangkat jaringan
+            untuk kegiatan kampus. Pengelolaan dilakukan oleh laboran dan asisten laboratorium.
+          </p>
+        </div>
+        <figure>
+          <img src="assets/laboratorium.jpg"
+               alt="Ruang praktikum Laboratorium Komputer Prodi dengan deretan komputer di atas meja"
+               width="800" height="600" loading="lazy">
+          <figcaption>Foto ruang praktikum Lab 1.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="judul-visi">
+      <h2 id="judul-visi">Visi dan Misi</h2>
+      <div class="grid-kartu">
+        <article class="kartu kartu-gelap">
+          <h3>Visi</h3>
+          <p>
+            Menjadi laboratorium komputer yang nyaman, terawat, dan mudah diakses
+            untuk mendukung kegiatan akademik dan praktik teknologi informasi mahasiswa.
+          </p>
+        </article>
+        <article class="kartu">
+          <h3>Misi</h3>
+          <ul>
+            <li>Menyediakan komputer dan jaringan yang andal untuk praktikum.</li>
+            <li>Memberi layanan peminjaman alat dan ruang yang cepat dan tertib.</li>
+            <li>Membiasakan mahasiswa menjaga fasilitas bersama.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="judul-tatib">
+      <h2 id="judul-tatib">Tata Tertib Lab</h2>
+      <p>Klik judul untuk membuka atau menutup aturan.</p>
+
+      <div class="akordeon" id="akordeon-tatib">
+        <div class="akordeon-item">
+          <h3 class="akordeon-judul">
+            <button class="akordeon-tombol" type="button" id="tombol-1" aria-expanded="true" aria-controls="panel-1">Jam Operasional</button>
+          </h3>
+          <div class="akordeon-isi" id="panel-1" role="region" aria-labelledby="tombol-1">
+            <p>Senin sampai Jumat pukul 08.00 sampai 16.00 WIB dan Sabtu pukul 08.00 sampai 12.00 WIB. Lab tutup pada hari Minggu dan hari libur.</p>
+          </div>
+        </div>
+
+        <div class="akordeon-item">
+          <h3 class="akordeon-judul">
+            <button class="akordeon-tombol" type="button" id="tombol-2" aria-expanded="false" aria-controls="panel-2">Penggunaan Komputer</button>
+          </h3>
+          <div class="akordeon-isi" id="panel-2" role="region" aria-labelledby="tombol-2" hidden>
+            <ul>
+              <li>Gunakan komputer sesuai jadwal praktikum.</li>
+              <li>Jangan memasang perangkat lunak tanpa izin laboran.</li>
+              <li>Simpan tugas di penyimpanan pribadi, lalu keluar dari akun setelah selesai.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="akordeon-item">
+          <h3 class="akordeon-judul">
+            <button class="akordeon-tombol" type="button" id="tombol-3" aria-expanded="false" aria-controls="panel-3">Peminjaman Alat dan Ruang</button>
+          </h3>
+          <div class="akordeon-isi" id="panel-3" role="region" aria-labelledby="tombol-3" hidden>
+            <ul>
+              <li>Ajukan peminjaman lewat formulir di halaman Kontak paling lambat satu hari sebelumnya.</li>
+              <li>Tunjukkan kartu identitas mahasiswa saat mengambil alat.</li>
+              <li>Kembalikan alat sesuai tanggal yang disepakati.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="akordeon-item">
+          <h3 class="akordeon-judul">
+            <button class="akordeon-tombol" type="button" id="tombol-4" aria-expanded="false" aria-controls="panel-4">Kebersihan dan Keamanan</button>
+          </h3>
+          <div class="akordeon-isi" id="panel-4" role="region" aria-labelledby="tombol-4" hidden>
+            <ul>
+              <li>Dilarang makan dan minum di dalam ruang lab.</li>
+              <li>Rapikan kursi dan meja sebelum meninggalkan ruangan.</li>
+              <li>Laporkan kerusakan atau kehilangan kepada laboran.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="akordeon-item">
+          <h3 class="akordeon-judul">
+            <button class="akordeon-tombol" type="button" id="tombol-5" aria-expanded="false" aria-controls="panel-5">Sanksi</button>
+          </h3>
+          <div class="akordeon-isi" id="panel-5" role="region" aria-labelledby="tombol-5" hidden>
+            <p>Keterlambatan pengembalian dicatat dan dapat menunda peminjaman berikutnya. Kerusakan akibat kelalaian menjadi tanggung jawab peminjam.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Laboratorium Komputer Prodi. All Rights Reserved.</p>
+    <a href="admin/index.html">Login Admin</a>
+  </footer>
+</body>
+</html>

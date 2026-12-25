@@ -1,0 +1,317 @@
+{
+  "waktu": "2026-12-25T12:08:22.065Z",
+  "skenario": {
+    "kontak": {
+      "infoAwal": {
+        "minTanggal": "2026-12-25",
+        "statusBuka": "● Sedang tutup (WIB)",
+        "kelasStatus": "status-buka tutup"
+      },
+      "tangkapanDesktop": "01-kontak-desktop.png",
+      "galatKosong": {
+        "galat": {
+          "galat-nama": "Nama wajib diisi.",
+          "galat-email": "Email wajib diisi.",
+          "galat-nomor-hp": "Nomor HP wajib diisi.",
+          "galat-tanggal": "Tanggal wajib diisi.",
+          "galat-alat": "Pilih alat atau ruang yang akan dipinjam."
+        },
+        "fokus": "nama",
+        "tidakSah": 5,
+        "ariaInvalid": [
+          "nama",
+          "email",
+          "nomor-hp",
+          "tanggal",
+          "alat"
+        ],
+        "suksesTampil": false,
+        "ringkasan": "",
+        "nilai": {
+          "nama": "",
+          "tanggal": "",
+          "alat": ""
+        }
+      },
+      "tangkapanGalatKosong": "02-kontak-galat-kosong.png",
+      "galatFormat": {
+        "galat": {
+          "galat-nama": "Nama minimal 3 karakter.",
+          "galat-email": "Format email tidak valid. Contoh: andi@kampus.ac.id.",
+          "galat-nomor-hp": "Nomor HP harus diawali 08 (atau +62) dan berisi 10–13 angka.",
+          "galat-tanggal": "Tanggal tidak boleh sebelum hari ini (Jumat, 25 Desember 2026).",
+          "galat-alat": "Pilih alat atau ruang yang akan dipinjam."
+        },
+        "fokus": "nama",
+        "tidakSah": 5,
+        "ariaInvalid": [
+          "nama",
+          "email",
+          "nomor-hp",
+          "tanggal",
+          "alat"
+        ],
+        "suksesTampil": false,
+        "ringkasan": "",
+        "nilai": {
+          "nama": "A",
+          "tanggal": "2026-12-24",
+          "alat": ""
+        }
+      },
+      "tangkapanGalatFormat": "03-kontak-galat-format.png",
+      "galatHariMinggu": {
+        "iso": "2026-12-27"
+      },
+      "galatMinggu": {
+        "galat": {
+          "galat-nama": "Nama minimal 3 karakter.",
+          "galat-email": "Format email tidak valid. Contoh: andi@kampus.ac.id.",
+          "galat-nomor-hp": "Nomor HP harus diawali 08 (atau +62) dan berisi 10–13 angka.",
+          "galat-tanggal": "Laboratorium tutup pada hari Minggu. Pilih tanggal lain.",
+          "galat-alat": "Pilih alat atau ruang yang akan dipinjam."
+        },
+        "fokus": "nama",
+        "tidakSah": 5,
+        "ariaInvalid": [
+          "nama",
+          "email",
+          "nomor-hp",
+          "tanggal",
+          "alat"
+        ],
+        "suksesTampil": false,
+        "ringkasan": "",
+        "nilai": {
+          "nama": "A",
+          "tanggal": "2026-12-27",
+          "alat": ""
+        }
+      },
+      "setelahBersihkan": {
+        "galat": {},
+        "fokus": "nama",
+        "tidakSah": 0,
+        "ariaInvalid": [],
+        "suksesTampil": false,
+        "ringkasan": "",
+        "nilai": {
+          "nama": "",
+          "tanggal": "",
+          "alat": ""
+        }
+      },
+      "tanggalDipakai": "2026-12-26",
+      "sukses": {
+        "galat": {},
+        "fokus": "notifikasi-sukses",
+        "tidakSah": 0,
+        "ariaInvalid": [],
+        "suksesTampil": true,
+        "ringkasan": "Terima kasih, Andi Saputra. Permohonan peminjaman Laptop untuk Sabtu, 26 Desember 2026 sudah kami catat. Konfirmasi dikirim ke andi.saputra@kampus.ac.id.",
+        "nilai": {
+          "nama": "",
+          "tanggal": "",
+          "alat": ""
+        }
+      },
+      "tangkapanSukses": "04-kontak-sukses.png",
+      "konsol": {
+        "console": [],
+        "galatHalaman": [],
+        "jaringanGagal": []
+      },
+      "tangkapanSeluler": "05-kontak-seluler.png",
+      "galatSeluler": {
+        "terbuka": true,
+        "ariaExpanded": "true",
+        "tertutupLagi": true
+      },
+      "bersihkanLocalStorage": "dihapus sebelum uji"
+    },
+    "profil": {
+      "tangkapanAwal": "06-profil-admin.png",
+      "dataAwal": {
+        "galat": {},
+        "tidakSah": 0,
+        "suksesTampil": false,
+        "teksBerhasil": "Profil berhasil disimpan.",
+        "kartu": {
+          "nama": "Rina Kartika, S.Kom.",
+          "email": "rina.kartika@kampus.ac.id",
+          "telepon": "0812-3456-7890",
+          "zona": "WIB (UTC+7)",
+          "foto": "foto-admin.svg"
+        },
+        "tersimpan": null
+      },
+      "galatKosong": {
+        "galat": {
+          "galat-nama": "Nama wajib diisi.",
+          "galat-email": "Email wajib diisi."
+        },
+        "tidakSah": 2,
+        "suksesTampil": false,
+        "teksBerhasil": "Profil berhasil disimpan.",
+        "kartu": {
+          "nama": "Rina Kartika, S.Kom.",
+          "email": "rina.kartika@kampus.ac.id",
+          "telepon": "0812-3456-7890",
+          "zona": "WIB (UTC+7)",
+          "foto": "foto-admin.svg"
+        },
+        "tersimpan": null
+      },
+      "tangkapanGalat": "07-profil-galat.png",
+      "galatFormat": {
+        "galat": {
+          "galat-nama": "Nama minimal 3 karakter.",
+          "galat-email": "Format email tidak valid. Contoh: nama@kampus.ac.id.",
+          "galat-telepon": "Nomor HP harus diawali 08 (atau +62) dan berisi 10–13 angka."
+        },
+        "tidakSah": 3,
+        "suksesTampil": false,
+        "teksBerhasil": "Profil berhasil disimpan.",
+        "kartu": {
+          "nama": "Rina Kartika, S.Kom.",
+          "email": "rina.kartika@kampus.ac.id",
+          "telepon": "0812-3456-7890",
+          "zona": "WIB (UTC+7)",
+          "foto": "foto-admin.svg"
+        },
+        "tersimpan": null
+      },
+      "suksesSimpan": {
+        "galat": {},
+        "tidakSah": 0,
+        "suksesTampil": true,
+        "teksBerhasil": "Profil dan pengaturan berhasil disimpan serta diterapkan pada kartu Data Admin Lab.",
+        "kartu": {
+          "nama": "Rina Kartika, M.Kom.",
+          "email": "rina.kartika@kampus.ac.id",
+          "telepon": "0813-1111-2222",
+          "zona": "WITA (UTC+8)",
+          "foto": "foto-admin.svg"
+        },
+        "tersimpan": "{\"nama\":\"Rina Kartika, M.Kom.\",\"email\":\"rina.kartika@kampus.ac.id\",\"telepon\":\"0813-1111-2222\",\"foto\":\"foto-admin.svg\",\"notifEmail\":false,\"tampilKontak\":true,\"barisTabel\":\"50\",\"zonaWaktu\":\"WITA\"}"
+      },
+      "tangkapanTersimpan": "08-profil-tersimpan.png",
+      "setelahMuatUlang": {
+        "galat": {},
+        "tidakSah": 0,
+        "suksesTampil": false,
+        "teksBerhasil": "Profil berhasil disimpan.",
+        "kartu": {
+          "nama": "Rina Kartika, M.Kom.",
+          "email": "rina.kartika@kampus.ac.id",
+          "telepon": "0813-1111-2222",
+          "zona": "WITA (UTC+8)",
+          "foto": "foto-admin.svg"
+        },
+        "tersimpan": "{\"nama\":\"Rina Kartika, M.Kom.\",\"email\":\"rina.kartika@kampus.ac.id\",\"telepon\":\"0813-1111-2222\",\"foto\":\"foto-admin.svg\",\"notifEmail\":false,\"tampilKontak\":true,\"barisTabel\":\"50\",\"zonaWaktu\":\"WITA\"}"
+      },
+      "setelahBatal": {
+        "galat": {},
+        "tidakSah": 0,
+        "suksesTampil": false,
+        "teksBerhasil": "Profil berhasil disimpan.",
+        "kartu": {
+          "nama": "Rina Kartika, M.Kom.",
+          "email": "rina.kartika@kampus.ac.id",
+          "telepon": "0813-1111-2222",
+          "zona": "WITA (UTC+8)",
+          "foto": "foto-admin.svg"
+        },
+        "tersimpan": "{\"nama\":\"Rina Kartika, M.Kom.\",\"email\":\"rina.kartika@kampus.ac.id\",\"telepon\":\"0813-1111-2222\",\"foto\":\"foto-admin.svg\",\"notifEmail\":false,\"tampilKontak\":true,\"barisTabel\":\"50\",\"zonaWaktu\":\"WITA\"}"
+      },
+      "galatFotoFormat": {
+        "pesan": "Format foto harus JPG, PNG, atau WebP.",
+        "berkasTersisa": 0
+      },
+      "galatFotoBesar": {
+        "pesan": "Ukuran foto maksimal 2 MB (berkas ini 2.2 MB).",
+        "berkasTersisa": 0
+      },
+      "pratinjauFoto": {
+        "awalanSrc": "data:image/png;base64,",
+        "pesan": ""
+      },
+      "tangkapanPratinjauFoto": null,
+      "setelahBatalFoto": {
+        "galat": {},
+        "tidakSah": 0,
+        "suksesTampil": false,
+        "teksBerhasil": "Profil berhasil disimpan.",
+        "kartu": {
+          "nama": "Rina Kartika, M.Kom.",
+          "email": "rina.kartika@kampus.ac.id",
+          "telepon": "0813-1111-2222",
+          "zona": "WITA (UTC+8)",
+          "foto": "foto-admin.svg"
+        },
+        "tersimpan": "{\"nama\":\"Rina Kartika, M.Kom.\",\"email\":\"rina.kartika@kampus.ac.id\",\"telepon\":\"0813-1111-2222\",\"foto\":\"foto-admin.svg\",\"notifEmail\":false,\"tampilKontak\":true,\"barisTabel\":\"50\",\"zonaWaktu\":\"WITA\"}"
+      },
+      "konsol": {
+        "console": [],
+        "galatHalaman": [],
+        "jaringanGagal": []
+      }
+    }
+  },
+  "konsol": {
+    "kontak": {
+      "console": [],
+      "galatHalaman": [],
+      "jaringanGagal": []
+    },
+    "profil": {
+      "console": [],
+      "galatHalaman": [],
+      "jaringanGagal": []
+    },
+    "halamanLain": {
+      "index.html": {
+        "console": [],
+        "galatHalaman": [],
+        "jaringanGagal": []
+      },
+      "tentang.html": {
+        "console": [
+          {
+            "jenis": "log-error",
+            "teks": "Failed to load resource: the server responded with a status of 404 (File not found) (http://127.0.0.1:8123/tentang.js)"
+          },
+          {
+            "jenis": "log-error",
+            "teks": "Failed to load resource: the server responded with a status of 404 (File not found) (http://127.0.0.1:8123/assets/img/lab-ruang.svg)"
+          }
+        ],
+        "galatHalaman": [],
+        "jaringanGagal": [
+          {
+            "status": 404,
+            "url": "http://127.0.0.1:8123/tentang.js"
+          },
+          {
+            "status": 404,
+            "url": "http://127.0.0.1:8123/assets/img/lab-ruang.svg"
+          }
+        ]
+      },
+      "laporan.html": {
+        "console": [],
+        "galatHalaman": [],
+        "jaringanGagal": []
+      },
+      "admin/index.html": {
+        "console": [],
+        "galatHalaman": [],
+        "jaringanGagal": []
+      }
+    }
+  },
+  "ringkasan": {
+    "kontakKonsolBersih": true,
+    "profilKonsolBersih": true
+  }
+}

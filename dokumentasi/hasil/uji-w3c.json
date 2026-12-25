@@ -1,0 +1,29 @@
+{
+  "sumber": "vnu.jar lokal (Nu Html Checker, mesin yang sama dengan validator.w3.org)",
+  "berkas": {
+    "index.html": {
+      "galat": [],
+      "peringatan": []
+    },
+    "tentang.html": {
+      "galat": [],
+      "peringatan": []
+    },
+    "kontak/kontak.html": {
+      "galat": [],
+      "peringatan": []
+    },
+    "admin/index.html": {
+      "galat": [],
+      "peringatan": []
+    },
+    "admin/profil.html": {
+      "galat": [],
+      "peringatan": []
+    },
+    "laporan.html": {
+      "galat": [],
+      "peringatan": []
+    }
+  }
+}
