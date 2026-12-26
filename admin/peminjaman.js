@@ -29,3 +29,40 @@ function saring() {
 cari.addEventListener("input", saring);
 filterStatus.addEventListener("change", saring);
 saring();
+
+const formTambah = document.getElementById("formTambah");
+const warnaStatus = {
+  Dipinjam: "text-bg-warning",
+  Dikembalikan: "text-bg-success",
+  Terlambat: "text-bg-danger",
+};
+
+// Tambah baris baru ke tabel saat tombol Simpan ditekan
+formTambah.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const nama = document.getElementById("inNama").value.trim();
+  const alat = document.getElementById("inAlat").value.trim();
+  const status = document.getElementById("inStatus").value;
+  const tanggal = new Date(
+    document.getElementById("inTanggal").value,
+  ).toLocaleDateString("id-ID", {
+    day: "2-digit",
+    month: "short",
+    year: "numeric",
+  });
+
+  const baris = isiTabel.insertRow();
+  baris.insertCell().textContent = nama;
+  baris.insertCell().textContent = alat;
+  baris.insertCell().textContent = tanggal;
+
+  const badge = document.createElement("span");
+  badge.className = "badge " + warnaStatus[status];
+  badge.textContent = status;
+  baris.insertCell().appendChild(badge);
+
+  formTambah.reset();
+  bootstrap.Modal.getInstance(document.getElementById("modalTambah")).hide();
+  saring();
+});
