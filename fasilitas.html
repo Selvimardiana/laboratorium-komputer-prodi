@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fasilitas Lab</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar" aria-label="Navigasi utama">
+        <a class="logo" href="index.html">Lab Komputer</a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Buka menu"
+        >
+          ☰
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="fasilitas.html" aria-current="page">Fasilitas</a></li>
+          <li><a href="kontak/kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Fasilitas Lab</h1>
+
+      <section>
+        <h2>Galeri</h2>
+        <figure>
+          <img
+            src="assets/img/ruang-lab.webp"
+            alt="Ruang lab dengan deretan komputer"
+            width="600"
+            height="400"
+          />
+          <figcaption>Ruang lab utama</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="assets/img/komputer.webp"
+            alt="Komputer praktikum di atas meja"
+            width="600"
+            height="400"
+          />
+          <figcaption>Komputer praktikum</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="assets/img/proyektor.webp"
+            alt="Proyektor untuk presentasi"
+            width="600"
+            height="400"
+          />
+          <figcaption>Proyektor</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="assets/img/jaringan.webp"
+            alt="Rak perangkat jaringan dan kabel"
+            width="600"
+            height="400"
+          />
+          <figcaption>Perangkat jaringan</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="assets/img/laptop.webp"
+            alt="Laptop yang bisa dipinjam"
+            width="600"
+            height="400"
+          />
+          <figcaption>Laptop pinjaman</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="assets/img/diskusi.webp"
+            alt="Meja untuk diskusi kelompok"
+            width="600"
+            height="400"
+          />
+          <figcaption>Area diskusi</figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>Tur Lab</h2>
+        <video controls width="600">
+          <source src="assets/media/tur-lab.mp4" type="video/mp4" />
+        </video>
+        <p>
+          <strong>Transkrip:</strong> Video tanpa narasi yang menampilkan ruang
+          komputer untuk praktikum.
+        </p>
+      </section>
+
+      <section>
+        <h2>Jadwal Praktikum</h2>
+        <table>
+          <caption>
+            Jadwal praktikum mingguan
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Hari</th>
+              <th scope="col">Jam</th>
+              <th scope="col">Mata Kuliah</th>
+              <th scope="col">Ruang</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Senin</td>
+              <td>08.00–10.00</td>
+              <td>Pemrograman Web 1</td>
+              <td>Lab 1</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>10.00–12.00</td>
+              <td>Basis Data</td>
+              <td>Lab 2</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>13.00–15.00</td>
+              <td>Jaringan Komputer</td>
+              <td>Lab 1</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>08.00–10.00</td>
+              <td>Struktur Data</td>
+              <td>Lab 2</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Laboratorium Komputer Prodi. All Rights Reserved.</p>
+      <a href="admin/index.html">Login Admin</a>
+    </footer>
+  </body>
+</html>
