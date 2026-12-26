@@ -77,4 +77,7 @@ formTambah.addEventListener("submit", function (event) {
   formTambah.reset();
   bootstrap.Modal.getInstance(document.getElementById("modalTambah")).hide();
   saring();
+  bootstrap.Toast.getOrCreateInstance(
+    document.getElementById("toastSukses"),
+  ).show();
 });
