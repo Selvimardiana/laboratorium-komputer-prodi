@@ -20,7 +20,24 @@
       <h1>Data Peminjaman</h1>
       <a href="index.html">Kembali ke Ringkasan</a>
 
-      <div class="table-responsive mt-3">
+      <div class="row g-2 mt-3">
+        <div class="col-md-8">
+          <label for="cari" class="form-label">Cari peminjam atau alat</label>
+          <input type="search" id="cari" class="form-control" />
+        </div>
+        <div class="col-md-4">
+          <label for="filterStatus" class="form-label">Status</label>
+          <select id="filterStatus" class="form-select">
+            <option value="">Semua</option>
+            <option>Dipinjam</option>
+            <option>Dikembalikan</option>
+            <option>Terlambat</option>
+          </select>
+        </div>
+      </div>
+      <p id="jumlah" class="mt-2" aria-live="polite"></p>
+
+      <div class="table-responsive">
         <table class="table table-striped">
           <caption>
             Daftar peminjaman ruang dan alat
@@ -92,5 +109,6 @@
       integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
       crossorigin="anonymous"
     ></script>
+    <script src="peminjaman.js"></script>
   </body>
 </html>
