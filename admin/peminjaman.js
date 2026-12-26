@@ -52,6 +52,18 @@ formTambah.addEventListener("submit", function (event) {
     year: "numeric",
   });
 
+  // Tolak data yang sama persis (nama, alat, dan tanggal)
+  const pesanGanda = document.getElementById("pesanGanda");
+  const ganda = Array.from(isiTabel.rows).some(function (row) {
+    return (
+      row.cells[0].textContent.toLowerCase() === nama.toLowerCase() &&
+      row.cells[1].textContent.toLowerCase() === alat.toLowerCase() &&
+      row.cells[2].textContent === tanggal
+    );
+  });
+
+  pesanGanda.classList.toggle("d-none", !ganda);
+  if (ganda) return;
   const baris = isiTabel.insertRow();
   baris.insertCell().textContent = nama;
   baris.insertCell().textContent = alat;
