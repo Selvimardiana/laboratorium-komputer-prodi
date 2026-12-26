@@ -48,6 +48,7 @@
               <th scope="col">Alat/Ruang</th>
               <th scope="col">Tanggal</th>
               <th scope="col">Status</th>
+              <th scope="col">Aksi</th>
             </tr>
           </thead>
           <tbody id="isiTabel">
@@ -182,6 +183,42 @@
           aria-atomic="true"
         >
           <div class="toast-body">Data peminjaman berhasil ditambahkan.</div>
+        </div>
+      </div>
+      <div
+        class="modal fade"
+        id="modalHapus"
+        tabindex="-1"
+        aria-labelledby="judulHapus"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="judulHapus">Hapus Peminjaman</h2>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Tutup"
+              ></button>
+            </div>
+            <div class="modal-body">
+              Yakin ingin menghapus data <strong id="namaHapus"></strong>?
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary"
+                data-bs-dismiss="modal"
+              >
+                Batal
+              </button>
+              <button type="button" class="btn btn-danger" id="tombolHapus">
+                Hapus
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </main>

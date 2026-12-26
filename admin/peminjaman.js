@@ -2,6 +2,14 @@ const cari = document.getElementById("cari");
 const filterStatus = document.getElementById("filterStatus");
 const isiTabel = document.getElementById("isiTabel");
 const jumlah = document.getElementById("jumlah");
+const formTambah = document.getElementById("formTambah");
+const modalHapus = document.getElementById("modalHapus");
+const warnaStatus = {
+  Dipinjam: "text-bg-warning",
+  Dikembalikan: "text-bg-success",
+  Terlambat: "text-bg-danger",
+};
+let barisDipilih;
 
 // Sembunyikan baris yang tidak cocok dengan pencarian dan status
 function saring() {
@@ -26,16 +34,23 @@ function saring() {
   jumlah.textContent = total + " data ditemukan";
 }
 
-cari.addEventListener("input", saring);
-filterStatus.addEventListener("change", saring);
-saring();
+// Tampilkan notifikasi di pojok kanan bawah
+function tampilToast(pesan) {
+  const toast = document.getElementById("toastSukses");
+  toast.querySelector(".toast-body").textContent = pesan;
+  bootstrap.Toast.getOrCreateInstance(toast).show();
+}
 
-const formTambah = document.getElementById("formTambah");
-const warnaStatus = {
-  Dipinjam: "text-bg-warning",
-  Dikembalikan: "text-bg-success",
-  Terlambat: "text-bg-danger",
-};
+// Pasang tombol Hapus di ujung baris
+function pasangTombolHapus(baris) {
+  const tombol = document.createElement("button");
+  tombol.type = "button";
+  tombol.className = "btn btn-sm btn-outline-danger";
+  tombol.textContent = "Hapus";
+  tombol.dataset.bsToggle = "modal";
+  tombol.dataset.bsTarget = "#modalHapus";
+  baris.insertCell().appendChild(tombol);
+}
 
 // Tambah baris baru ke tabel saat tombol Simpan ditekan
 formTambah.addEventListener("submit", function (event) {
@@ -64,6 +79,7 @@ formTambah.addEventListener("submit", function (event) {
 
   pesanGanda.classList.toggle("d-none", !ganda);
   if (ganda) return;
+
   const baris = isiTabel.insertRow();
   baris.insertCell().textContent = nama;
   baris.insertCell().textContent = alat;
@@ -73,11 +89,29 @@ formTambah.addEventListener("submit", function (event) {
   badge.className = "badge " + warnaStatus[status];
   badge.textContent = status;
   baris.insertCell().appendChild(badge);
+  pasangTombolHapus(baris);
 
   formTambah.reset();
   bootstrap.Modal.getInstance(document.getElementById("modalTambah")).hide();
   saring();
-  bootstrap.Toast.getOrCreateInstance(
-    document.getElementById("toastSukses"),
-  ).show();
+  tampilToast("Data peminjaman berhasil ditambahkan.");
 });
+
+// relatedTarget = tombol Hapus yang diklik, dipakai untuk tahu barisnya
+modalHapus.addEventListener("show.bs.modal", function (event) {
+  barisDipilih = event.relatedTarget.closest("tr");
+  document.getElementById("namaHapus").textContent =
+    barisDipilih.cells[0].textContent;
+});
+
+document.getElementById("tombolHapus").addEventListener("click", function () {
+  barisDipilih.remove();
+  bootstrap.Modal.getInstance(modalHapus).hide();
+  saring();
+  tampilToast("Data peminjaman berhasil dihapus.");
+});
+
+cari.addEventListener("input", saring);
+filterStatus.addEventListener("change", saring);
+Array.from(isiTabel.rows).forEach(pasangTombolHapus);
+saring();
