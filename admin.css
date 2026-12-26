@@ -95,3 +95,18 @@
   border-color: #b00020;
   box-shadow: 0 0 0 0.25rem rgba(176, 0, 32, 0.15);
 }
+
+/* ---------- Data Peminjaman (admin/peminjaman.html) ---------- */
+#isiTabel td {
+  vertical-align: middle;
+}
+
+@media (max-width: 576px) {
+  #isiTabel td {
+    font-size: 0.875rem;
+  }
+
+  [data-bs-target="#modalTambah"] {
+    width: 100%;
+  }
+}
